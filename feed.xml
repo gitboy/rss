@@ -13,12 +13,28 @@
       <link>https://www.faithfulwordbaptist.org/page5.html</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 21:39:39 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:22:59 +0000</lastBuildDate>
     <itunes:category text="Religion &amp; Spirituality">
       <itunes:category text="Christianity"/>
     </itunes:category>
     <itunes:image href="https://gitboy.github.io/rss/cover.png"/>
     <itunes:explicit>no</itunes:explicit>
+    <item>
+      <title>2 Kings 24: Signs God is Angry with You</title>
+      <description>2 Kings 24: Signs God is Angry with You</description>
+      <guid isPermaLink="false">https://www.faithfulwordbaptist.org/112926p.mp3</guid>
+      <enclosure url="https://www.faithfulwordbaptist.org/112926p.mp3" length="86327147" type="audio/mpeg"/>
+      <pubDate>Sun, 29 Nov 2026 18:00:00 +0000</pubDate>
+      <itunes:author>Pastor Anderson</itunes:author>
+    </item>
+    <item>
+      <title>Prodigal Son vs. Absalom</title>
+      <description>Prodigal Son vs. Absalom</description>
+      <guid isPermaLink="false">https://www.faithfulwordbaptist.org/112926a.mp3</guid>
+      <enclosure url="https://www.faithfulwordbaptist.org/112926a.mp3" length="158577600" type="audio/mpeg"/>
+      <pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
+      <itunes:author>Pastor Anderson</itunes:author>
+    </item>
     <item>
       <title>How to Ruin Thanksgiving</title>
       <description>How to Ruin Thanksgiving</description>
@@ -4073,14 +4089,6 @@
       <guid isPermaLink="false">https://www.faithfulwordbaptist.org/120323p.mp3</guid>
       <enclosure url="https://www.faithfulwordbaptist.org/120323p.mp3" length="58007081" type="audio/mpeg"/>
       <pubDate>Sun, 03 Dec 2023 18:00:00 +0000</pubDate>
-      <itunes:author>Pastor Anderson</itunes:author>
-    </item>
-    <item>
-      <title>Nothing But the Blood</title>
-      <description>Nothing But the Blood</description>
-      <guid isPermaLink="false">https://www.faithfulwordbaptist.org/120323a.mp3</guid>
-      <enclosure url="https://www.faithfulwordbaptist.org/120323a.mp3" length="49619764" type="audio/mpeg"/>
-      <pubDate>Sun, 03 Dec 2023 10:00:00 +0000</pubDate>
       <itunes:author>Pastor Anderson</itunes:author>
     </item>
   </channel>
