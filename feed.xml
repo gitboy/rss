@@ -13,12 +13,28 @@
       <link>https://www.faithfulwordbaptist.org/page5.html</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 03:27:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 04:59:21 +0000</lastBuildDate>
     <itunes:category text="Religion &amp; Spirituality">
       <itunes:category text="Christianity"/>
     </itunes:category>
     <itunes:image href="https://gitboy.github.io/rss/cover.png"/>
     <itunes:explicit>no</itunes:explicit>
+    <item>
+      <title>2 Kings 25: Four Ironies</title>
+      <description>2 Kings 25: Four Ironies</description>
+      <guid isPermaLink="false">https://www.faithfulwordbaptist.org/120626p.mp3</guid>
+      <enclosure url="https://www.faithfulwordbaptist.org/120626p.mp3" length="137204160" type="audio/mpeg"/>
+      <pubDate>Sun, 06 Dec 2026 18:00:00 +0000</pubDate>
+      <itunes:author>Pastor Anderson</itunes:author>
+    </item>
+    <item>
+      <title>This is War!</title>
+      <description>This is War!</description>
+      <guid isPermaLink="false">https://www.faithfulwordbaptist.org/120626a.mp3</guid>
+      <enclosure url="https://www.faithfulwordbaptist.org/120626a.mp3" length="134983680" type="audio/mpeg"/>
+      <pubDate>Sun, 06 Dec 2026 10:00:00 +0000</pubDate>
+      <itunes:author>Pastor Anderson</itunes:author>
+    </item>
     <item>
       <title>Pharisees and Sadducees</title>
       <description>Pharisees and Sadducees</description>
@@ -4065,22 +4081,6 @@
       <guid isPermaLink="false">https://www.faithfulwordbaptist.org/121323p.mp3</guid>
       <enclosure url="https://www.faithfulwordbaptist.org/121323p.mp3" length="57561125" type="audio/mpeg"/>
       <pubDate>Wed, 13 Dec 2023 18:00:00 +0000</pubDate>
-      <itunes:author>Pastor Anderson</itunes:author>
-    </item>
-    <item>
-      <title>Divorce and Deuteronomy</title>
-      <description>Divorce and Deuteronomy</description>
-      <guid isPermaLink="false">https://www.faithfulwordbaptist.org/121023p.mp3</guid>
-      <enclosure url="https://www.faithfulwordbaptist.org/121023p.mp3" length="60555835" type="audio/mpeg"/>
-      <pubDate>Sun, 10 Dec 2023 18:00:00 +0000</pubDate>
-      <itunes:author>Pastor Anderson</itunes:author>
-    </item>
-    <item>
-      <title>Remember That You Were a Servant</title>
-      <description>Remember That You Were a Servant</description>
-      <guid isPermaLink="false">https://www.faithfulwordbaptist.org/121023a.mp3</guid>
-      <enclosure url="https://www.faithfulwordbaptist.org/121023a.mp3" length="43312656" type="audio/mpeg"/>
-      <pubDate>Sun, 10 Dec 2023 10:00:00 +0000</pubDate>
       <itunes:author>Pastor Anderson</itunes:author>
     </item>
   </channel>
