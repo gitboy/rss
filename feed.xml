@@ -13,12 +13,20 @@
       <link>https://www.faithfulwordbaptist.org/page5.html</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 04:59:21 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:00:31 +0000</lastBuildDate>
     <itunes:category text="Religion &amp; Spirituality">
       <itunes:category text="Christianity"/>
     </itunes:category>
     <itunes:image href="https://gitboy.github.io/rss/cover.png"/>
     <itunes:explicit>no</itunes:explicit>
+    <item>
+      <title>The Iniquity is Not Yet Full</title>
+      <description>The Iniquity is Not Yet Full</description>
+      <guid isPermaLink="false">https://www.faithfulwordbaptist.org/120926p.mp3</guid>
+      <enclosure url="https://www.faithfulwordbaptist.org/120926p.mp3" length="156522240" type="audio/mpeg"/>
+      <pubDate>Wed, 09 Dec 2026 18:00:00 +0000</pubDate>
+      <itunes:author>Pastor Anderson</itunes:author>
+    </item>
     <item>
       <title>2 Kings 25: Four Ironies</title>
       <description>2 Kings 25: Four Ironies</description>
