@@ -13,7 +13,7 @@
       <link>https://www.faithfulwordbaptist.org/page5.html</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:08:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 20:51:14 +0000</lastBuildDate>
     <itunes:category text="Religion &amp; Spirituality">
       <itunes:category text="Christianity"/>
     </itunes:category>
@@ -4082,22 +4082,6 @@
       <enclosure url="https://www.faithfulwordbaptist.org/010324p.mp3" length="75410223" type="audio/mpeg"/>
       <pubDate>Wed, 03 Jan 2024 18:00:00 +0000</pubDate>
       <itunes:author>Pastor Bruce Mejia</itunes:author>
-    </item>
-    <item>
-      <title>Guided Into All Truth</title>
-      <description>Guided Into All Truth</description>
-      <guid isPermaLink="false">https://www.faithfulwordbaptist.org/123123p.mp3</guid>
-      <enclosure url="https://www.faithfulwordbaptist.org/123123p.mp3" length="64452104" type="audio/mpeg"/>
-      <pubDate>Sun, 31 Dec 2023 18:00:00 +0000</pubDate>
-      <itunes:author>Pastor Anderson</itunes:author>
-    </item>
-    <item>
-      <title>Monomania</title>
-      <description>Monomania</description>
-      <guid isPermaLink="false">https://www.faithfulwordbaptist.org/123123a.mp3</guid>
-      <enclosure url="https://www.faithfulwordbaptist.org/123123a.mp3" length="68738341" type="audio/mpeg"/>
-      <pubDate>Sun, 31 Dec 2023 10:00:00 +0000</pubDate>
-      <itunes:author>Pastor Anderson</itunes:author>
     </item>
   </channel>
 </rss>
