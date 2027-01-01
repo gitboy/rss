@@ -13,12 +13,20 @@
       <link>https://www.faithfulwordbaptist.org/page5.html</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 20:51:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:14:20 +0000</lastBuildDate>
     <itunes:category text="Religion &amp; Spirituality">
       <itunes:category text="Christianity"/>
     </itunes:category>
     <itunes:image href="https://gitboy.github.io/rss/cover.png"/>
     <itunes:explicit>no</itunes:explicit>
+    <item>
+      <title>Thinly-veiled Works Salvation</title>
+      <description>Thinly-veiled Works Salvation</description>
+      <guid isPermaLink="false">https://www.faithfulwordbaptist.org/123026p.mp3</guid>
+      <enclosure url="https://www.faithfulwordbaptist.org/123026p.mp3" length="160811520" type="audio/mpeg"/>
+      <pubDate>Wed, 30 Dec 2026 18:00:00 +0000</pubDate>
+      <itunes:author>Pastor Anderson</itunes:author>
+    </item>
     <item>
       <title>Leviticus 2: the Meat Offering</title>
       <description>Leviticus 2: the Meat Offering</description>
